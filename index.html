@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responseStyle.css">
+    <script src="https://kit.fontawesome.com/69a126a24e.js" crossorigin="anonymous"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>Prince Burger | Home</title>
+    <link rel="icon" type="image/x-icon" href="./images/icon.ico">
+</head>
+<body>
+  <!------------------------------------------  -->
+  <!-- Navigation Bar -->
+  <div class="wraper">
+    <div class="navBar">
+      <div class="phoneViewWrapper">
+        <div class="logo">
+          <a href="#"><h1>👑</h1><h1>PRINCE<br>BURGER</h1></a>
+        </div>
+      </div>
+      <div class="navBar navBarAddition">
+
+        <input type="checkbox" class="burgerBtn" id="checkness">
+        <label for="checkness" class="burgerBtn burgerAddition"><i class="fa-solid fa-bars"></i></label>
+
+        <nav>
+          <label for="checkness" class="ekis"><i class="fa-solid fa-xmark"></i></label>
+          <a class="profile" href="profile.html">Profile</a>
+          <a href="index.html" class="navigationActive">Home</a>
+          <a href="reserve.html">Reservation</a>
+          <a href="offers.html">Location</a>
+          <a href="career.html">Career</a>
+        </nav>
+        <div class="icons">
+          <a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
+          <a href="profile.html" class="astronaut"><i class="fa-solid fa-user-astronaut"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+    <!-- Hero Section -->
+<div class="heroWrapper">
+  <div class="bgContainer">
+    <div class="hero">
+      <img src="./images/hero-image.png" class="heroImg">
+      <div class="menuHere">
+        <div class="brokenLine">
+          <!-- <svg width="600" height="21" version="1.1" xmlns="http://www.w3.org/2000/svg"> -->
+            <line stroke-dasharray="15, 10, 5, 10" x1="0" y1="10" x2="600" y2="10" style="stroke-width: 2px; stroke: rgb(255, 255, 255);"></line>
+          </svg>
+        </div>
+        <div class="menuLink">
+          <a href="#menu"><h2>Menu Here <i class="fa-sharp fa-solid fa-arrow-down"></i></h2></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- 1st Section -->
+    <div class="intro">
+        <div class="intro-image" data-aos="fade-right">
+            <img src="./images/Floating-burger-transparent-background-PNG.png">
+        </div>
+        <div class="intro-content" data-aos="fade-left">
+            <h1>
+                FIND YOUR BEST TASTED FOOD & DRINK JUST IN ONE PLACE
+            </h1>
+            <p>Looking for the perfect spot to satisfy your cravings for great food and drink? Look no further than our one-stop shop for your craving needs.</p>
+            <p>Not only is our menu extensive and diverse, but our atmosphere is welcoming and cozy. We've created a space where you can relax, unwind and enjoy the company of friends and family while indulging in the best food and drink on offer.</p>
+
+                <div class="counter-wrapper">
+                    <div class="count">
+                        <h1>999+</h1>
+                        <p>ORDERS</p>
+                    </div>
+                    <div class="count">
+                        <h1>999+</h1>
+                        <p>VISITORS</p>
+                    </div>
+                    <div class="count">
+                        <h1>999+</h1>
+                        <p>DELIVERIES</p>
+                    </div>
+                    <div class="count">
+                        <h1>999+</h1>
+                        <p>BURGERS MADE</p>
+                    </div>
+                </div>
+
+                <button id="aboutUs">About Us</button>
+        </div>
+       
+    </div>
+    <br id="menu">
+    <br>
+    <br>
+
+    <!-- MENU -->
+    <div class="menuContainer" id="menuCon">
+    
+        <div class="menubutton">
+            <h1 >Our Way, Our Menu</h1>
+            <p>Our burgers are made with high-quality ingredients and packed with delicious flavors that will satisfy your taste buds. Here are some of our mouthwatering options:</p>
+        <div class="menuBtn">
+        <button id="tab-1" class="buttons">Burger</button>
+        <button id="tab-2" class="buttons">Drinks</button>
+        <button id="tab-3" class="buttons">Snacks</button>
+        </div>
+        </div>
+
+    <div id="containerDivision">
+        <div id="div-1" class=" divi divi-1 active">
+            <div class="burgerContainer">
+              <div class="cardWrapper">
+                <div class="card">
+                  <div class="price">
+                    <h3>₱109.00</h3>
+                  </div>
+                    <img src="./images/Craft-beef-burger-with-cheese-png.png" alt="Avatar" style="width:100%">
+                    <div class="container">
+                      <h4><b>Classic Cheeseburger</b></h4> 
+                      <p>Juicy beef, melted cheese, and all the classic fixings</p>
+                      <div class="priceCart">
+                        <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Classic Cheeseburger`, 109)"></i></a>
+                        <button id="orderNow" onclick="addToCart(`Classic Cheeseburger`, 109)">Order Now!</button>
+                      </div>
+                    </div>
+                  </div>
+                  </div>
+                  <!--  -->
+                  <div class="cardWrapper">
+                  <div class="card">
+                     <div class="price">
+                    <h3>₱120.00</h3>
+                  </div>
+                    <img src="./images/spicy chicken.png" alt="Avatar" style="width:100%">
+                    <div class="container">
+                      <h4><b>Spicy Chicken Burger</b></h4> 
+                      <p>Spice up your life with a fiery chicken burger.</p> 
+                      <div class="priceCart">
+                        <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Spicy Chicken Burger`, 120)"></i></a>
+                        <button id="orderNow" onclick="addToCart(`Spicy Chicken Burger`, 120)">Order Now!</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                  <!--  -->
+                  <div class="cardWrapper">
+                  <div class="card">
+                     <div class="price">
+                    <h3>149.00</h3>
+                  </div>
+                    <img src="./images/beef cheese burg.png" alt="Avatar" style="width:100%">
+                    <div class="container">
+                      <h4><b>Beef Cheese Burger</b></h4> 
+                      <p>Pure satisfaction in every bite of this beefy, cheesy burger.</p> 
+                      <div class="priceCart">
+                       <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Beef Cheese Burger`, 149)"></i></a>
+                        <button id="orderNow" onclick="addToCart(`Beef Cheese Burger`, 149)">Order Now!</button>
+                      </div>
+                    </div>
+                  </div>
+                  </div>
+                  <!--  -->
+                  <div class="cardWrapper">
+                  <div class="card">
+                     <div class="price">
+                    <h3>168.00</h3>
+                  </div>
+                    <img src="./images/bacon.png" alt="Avatar" style="width:100%">
+                    <div class="container">
+                      <h4><b>Bacon Burger</b></h4> 
+                      <p>Indulge in savory satisfaction with every crispy, smoky bite.</p> 
+                      <div class="priceCart">
+                       <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Bacon Burger`, 168)"></i></a>
+                        <button id="orderNow" onclick="addToCart(`Bacon Burger`, 168)">Order Now!</button>
+                      </div>
+                    </div>
+                  </div>
+                  </div>
+                  <!--  -->
+                  <div class="cardWrapper">
+                  <div class="card">
+                     <div class="price">
+                    <h3>209.00</h3>
+                  </div>
+                    <img src="./images/PngItem_4272017.png" alt="Avatar" style="width:100%">
+                    <div class="container">
+                      <h4><b>BBQ Burger</b></h4> 
+                      <p>Get ready to sink your teeth into smoky, saucy perfection.</p> 
+                      <div class="priceCart">
+                       <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`BBQ Burger`, 209)"></i></a>
+                        <button id="orderNow" onclick="addToCart(`BBQ Burger`, 209)">Order Now!</button>
+                      </div>
+                    </div>
+                  </div>
+                  </div>
+                  <!--  -->
+                  <div class="cardWrapper">
+                  <div class="card">
+                     <div class="price">
+                    <h3>99.00</h3>
+                  </div>
+                    <img src="./images/chicken burger.png" alt="Avatar" style="width:100%">
+                    <div class="container">
+                      <h4><b>Chicken Burger</b></h4> 
+                      <p>Upgrade your burger game with a succulent chicken patty.</p> 
+                      <div class="priceCart">
+                       <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Chicken Burger`, 99)"></i></a>
+                        <button id="orderNow" onclick="addToCart(`Chicken Burger`, 99)">Order Now!</button>
+                      </div>
+                    </div>
+                  </div>
+                  </div>
+                  <!--  -->
+                  <div class="cardWrapper">
+                  <div class="card">
+                     <div class="price">
+                    <h3>339.00</h3>
+                  </div>
+                    <img src="./images/P6GMEWP-x.png" alt="Avatar" style="width:100%">
+                    <div class="container">
+                      <h4><b>Black Beef Burger</b></h4> 
+                      <p>Bold flavor, black bun - this burger means serious business.</p>  
+                      <div class="priceCart">
+                       <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Black Beef Burger`, 339)"></i></a>
+                        <button id="orderNow" onclick="addToCart(`Black Beef Burger`, 339)">Order Now!</button>
+                      </div>
+                    </div>
+                  </div> 
+                  </div>
+            </div>
+        </div>
+        <div id="div-2" class=" divi divi-2">
+          <div class="burgerContainer">
+                <!--  -->
+                <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>99.00</h3>
+                </div>
+                  <img src="./images/cola.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Cold Cola</b></h4> 
+                    <p>Refresh your thirst with the classic taste of ice-cold cola.</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Cold Cola`, 99)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Cold Cola`, 99)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>139.00</h3>
+                </div>
+                  <img src="./images/avocado.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Avocado Milkshake</b></h4> 
+                    <p>Smooth, creamy, and packed with healthy fats.</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Avocado Milkshake`, 139)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Avocado Milkshake`, 139)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>169.00</h3>
+                </div>
+                  <img src="./images/chocolate shake.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Chocolate Shake</b></h4> 
+                    <p>Indulge chocolate goodness with every satisfying sip!</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Chocolate Shake`, 169)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Chocolate Shake`, 169)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>209.00</h3>
+                </div>
+                  <img src="./images/coffe praf.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Coffee Frappucino</b></h4> 
+                    <p>Indulge in a creamy, icy blend of coffee perfection today!</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Coffe Frappucino`, 209)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Coffe Frappucino`, 209)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>214.00</h3>
+                </div>
+                  <img src="./images/milk tea.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Milk Tea</b></h4> 
+                    <p>Sip, Savor, and Indulge in Creamy Bliss with Milk Tea!</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Milk Tea`, 214)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Milk Tea`, 214)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>89.00</h3>
+                </div>
+                  <img src="./images/cappuccino.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Cappuccino</b></h4> 
+                    <p>Refresh your thirst with the classic taste of ice-cold cola.</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Cappuccino`, 89)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Cappuccino`, 89)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>79.00</h3>
+                </div>
+                  <img src="./images/iced tea.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Iced Tea</b></h4> 
+                    <p>Refreshing sip of summer in a glass, meet iced tea.</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Iced Tea`, 79)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Iced Tea`, 79)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>199.00</h3>
+                </div>
+                  <img src="./images/matcha.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Matcha Milkshake</b></h4> 
+                    <p>Indulge in a creamy green dream with matcha milkshake madness!</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Matcha Milkshake`, 199)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Matcha Milkshake`, 199)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+                
+
+          </div>
+        </div>
+        <div id="div-3" class=" divi divi-3">
+          <div class="burgerContainer">
+              <!--  -->
+              <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>145.00</h3>
+                </div>
+                  <img src="./images/donuts.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Chocolate Muffin Donuts</b></h4> 
+                    <p>Muffin tops meet donut holes in this heavenly pastry hybrid.</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Chocolate Muffin Donuts`, 145)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Chocolate Muffin Donuts`, 145)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>119.00</h3>
+                </div>
+                  <img src="./images/fries.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>French Fries</b></h4> 
+                    <p>Golden crispy goodness, the perfect sidekick for any meal.</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Frech Fries`, 119)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Frech Fries`, 119)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>174.00</h3>
+                </div>
+                  <img src="./images/pancake.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Blue Berry Pancake</b></h4> 
+                    <p>Fluffy stacks of blueberry bliss to start your morning right.</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Blue Berry Pancake`, 174)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Blue Berry Pancake`, 174)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>235.00</h3>
+                </div>
+                  <img src="./images/tacco.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Meaty Taco</b></h4> 
+                    <p>Satisfy your cravings with our savory meaty taco fiesta! </p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Meaty Taco`, 235)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Meaty Taco`, 235)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+               <!--  -->
+               <div class="cardWrapper">
+                <div class="card">
+                   <div class="price">
+                  <h3>269.00</h3>
+                </div>
+                  <img src="./images/cake.png" alt="Avatar" style="width:100%">
+                  <div class="container">
+                    <h4><b>Chocolate cake Doughnut Fudge</b></h4> 
+                    <p>Sip, Savor, and Indulge in Creamy Bliss with Milk Tea!</p> 
+                    <div class="priceCart">
+                      <a><i class="fa-solid fa-basket-shopping" onclick="addToCart(`Chocolate cake Doughnut Fudge`, 269)"></i></a>
+                      <button id="orderNow" onclick="addToCart(`Chocolate cake Doughnut Fudge`, 269)">Order Now!</button>
+                    </div>
+                  </div>
+                </div>
+              </div>  
+          </div>
+        </div>
+    </div>
+    </div>
+    <!-- Phone Order -->
+    <div class="intro">
+      <div class="intro-image" data-aos="fade-right">
+          <img id="phone" src="./images/phone.png">
+      </div>
+      <div class="intro-content phoneSec" data-aos="fade-left" >
+          <h1>
+              Dont Worry! You can order your food just by Phone
+          </h1>
+          <p>Our mobile ordering system is user-friendly and secure, ensuring that your information and payment details are protected. Plus, you'll receive real-time updates on the status of your order and estimated time of arrival, so you can plan your day accordingly.</p>
+          <p>So what are you waiting for? Download our mobile app or visit our website today to start ordering your favorite burgers with just a few taps on your phone!</p>
+          <a href="#menu"><button id="aboutUs">Order Now!</button></a>
+          <!-- <button id="phoneBtn"><i class="fa-solid fa-motorcycle"></i> Order To Deliver</button> -->
+          <!-- <button id="phoneBtn"><i class="fa-solid fa-hand-holding-heart"></i> Order To Pickup</button> -->
+
+              </div>
+            </div>
+        <!-- testimonials -->
+        <div class="testimonialsWrapper"> 
+            <div class="titleTest">
+                <h1>CUSTOMER REVIEW</h1>
+            </div>
+        <div class="testimonials">
+
+            <div class="testimonial">
+                <img src='https://avataaars.io/?avatarStyle=Circle&topType=Hat&accessoriesType=Round&facialHairType=BeardMajestic&facialHairColor=BlondeGolden&clotheType=BlazerSweater&clotheColor=PastelOrange&graphicType=Skull&eyeType=Default&eyebrowType=SadConcernedNatural&mouthType=Twinkle&skinColor=Tanned'/>
+              <p>"I absolutely love the burgers at this restaurant! The buns are always perfectly toasted and the meat is juicy and flavorful. Plus, the toppings are always fresh and delicious. I come here regularly and I have never been disappointed with my meal. If you're looking for a great burger joint, this is definitely the place to go!"
+
+              </p>
+              <p class="author">- Boy Tapang</p>
+            </div>
+            <div class="testimonial">
+                <img src='https://avataaars.io/?avatarStyle=Circle&topType=ShortHairTheCaesar&accessoriesType=Wayfarers&hairColor=Platinum&facialHairType=Blank&facialHairColor=Auburn&clotheType=GraphicShirt&clotheColor=PastelRed&graphicType=Hola&eyeType=Squint&eyebrowType=Angry&mouthType=Grimace&skinColor=Black'/>
+              <p>"I recently visited this burger restaurant with a group of friends and we all had a fantastic time. The atmosphere is fun and lively, and the service was excellent. But the real star of the show was the food - the burgers were incredible! I especially loved the variety of toppings and sauces available. Overall, I highly recommend this restaurant to anyone looking for a great meal and a good time."</p>
+              <p class="author">- John Cena</p>
+            </div>
+            <div class="testimonial">
+                <img src='https://avataaars.io/?avatarStyle=Circle&topType=ShortHairDreads02&accessoriesType=Prescription01&hairColor=BrownDark&facialHairType=BeardLight&facialHairColor=Black&clotheType=BlazerSweater&clotheColor=Blue01&eyeType=Hearts&eyebrowType=DefaultNatural&mouthType=Smile&skinColor=Light'/>
+              <p>"I'm a bit of a burger connoisseur and I have to say, this restaurant blew me away. The quality of the meat was top-notch and the flavors were perfectly balanced. I appreciated that they offered a range of burger sizes so I could choose the one that suited my appetite. And to top it off, the fries were crispy and delicious. I'll definitely be coming back to this restaurant again and again!"</p>
+              <p class="author">- Will Smith</p>
+            </div>
+          </div>
+        </div>
+
+    <!-- NEWSPAPER SECTION -->
+    <div class="newsPaperSection" id="newsPaper">
+        <div class="newsDesc">
+            <h1>GET EXCLUSIVE UPDATE</h1>
+            <span>To receive the most recent updates and promotions, subscribe to our newspaper.</span>
+        </div>
+        <div class="newsForm">
+            <input type="email" placeholder="Email">   
+            <button id="submitBTN"><i class="fa-sharp fa-solid fa-paper-plane"></i>      Subscribe Now</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer-container">
+        <footer>
+            <div class="logos" id="top">
+                <h1><a href="#"><h1>👑</h1><h1>PRINCE<br>BURGER</h1></h1><a></a>
+                <span>Experience Royalty in Every Bite: <br>Visit Prince Burger Today!</span>
+                    
+            </div>
+            <div class="links">
+                <ul> <h3>QUICK LINKS</h3>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="reserve.html">Reservation</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="team.html">Team</a></li>
+                </ul>
+            </div>
+            <div class="contacts">
+                <div>
+                    <h3>PHONE</h3>
+                    <p>+62831-2864-349-1</p>
+                </div>
+                <div>
+                    <h3>EMAIL</h3>
+                    <p>contact@princeburger.com</p>
+                </div>
+    
+    
+            </div>
+            <div class="follow">
+                <div>
+                    <h3>ADDRESS</h3>
+                    <p>56th St, Taguig, Metro Manila, Philippines</p>
+                </div>
+                <div>
+                    <h3>FOLLOW</h3>
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-discord"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-solid fa-basketball"></i>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+
+    
+</body>
+<script>
+    AOS.init();
+  </script>
+<script src="cart.js"></script>
+<script src="script.js"></script>
+</html>
